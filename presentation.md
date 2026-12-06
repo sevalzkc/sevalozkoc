@@ -4,10 +4,14 @@ layout: default
 title: Presentation
 ---
 
-#  DIGIAL TWINS
+#  DIGItAL TWINS
+
+
 
 **References:**
 -
+
+
 
 ---
 [← Back to Home](./)
