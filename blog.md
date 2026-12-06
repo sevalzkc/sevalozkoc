@@ -16,7 +16,8 @@ I think our main problem is expecting ourselves to speak like a native or a perf
 - https://linguisticforum.com/index.php/ling/article/view/235
 - https://www.sciencedirect.com/science/article/pii/S1877042811021744
 
-**AI Usage:**I wrote the text myself.I got help from AI with summarizing the articles, translating the text into English, and fixing spelling mistakes.
+**AI Usage:**
+I wrote the text myself.I got help from AI with summarizing the articles, translating the text into English, and fixing spelling mistakes.
 
 ---
 [← Back to Home](./)
