@@ -11,3 +11,8 @@ Being in a place where I can introduce myself makes me happy, so this site will 
 Thank you for visiting my site and getting to know me.
 
 
+---
+## Blog Posts
+- [The Fear of Making Mistakes When Learning a Second Language](blog.html)
+
+
