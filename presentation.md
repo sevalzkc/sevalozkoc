@@ -4,7 +4,7 @@ layout: default
 title: Presentation
 ---
 
-#  DIGItAL TWINS
+#  DIGITAL TWINS
 
 
 
