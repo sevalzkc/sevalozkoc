@@ -1,21 +1,11 @@
 # DIGITAL TWINS
+If you are interested in learning more about Digital Twins, you can explore the topic in detail through our presentation slides below.
 
 ## Presentation Slides
 
 * [Download / View Slides (PDF)](digital-twins.pdf)
 
 <iframe src="digital-twins.pdf" width="100%" height="600px" style="border: 1px solid #ccc;"></iframe>
-
-## What Is a Digital Twin?
-A digital twin is a living virtual copy of a real object, system, or process. Unlike a simple picture or a static 3D model, it stays connected to the real physical world through continuous data. This connection lets us watch what happens right now, understand system behavior, and test changes safely before touching the real thing. Teams develop digital twins to save time and money, run tests in difficult or risky conditions, and get early warnings before breakdowns happen.
-
-## History and How It Works
-The roots of this approach appear in space missions like Apollo 13, where engineers on Earth used simulations to solve real problems in space, and the idea later developed with work by Michael Grieves and John Vickers. Today, a digital twin runs on a clear cycle: **Sense** (sensors collect data such as temperature, pressure, or movement), **Send** (networks and IoT devices send data to a digital system), **Process** (models combine raw numbers with context—like unit, time, source, and coordinates—to create meaning), **Update** (the virtual model reflects the real state), and **Predict** (models forecast future outcomes).
-
-Data only becomes useful when we understand its context—for example, `30` alone is just a number, whereas `30°C` means temperature and `30 km/h` means speed. In our presentation, we also show how temperature data and a mathematical model can predict fruit ripening in a refrigerated container, and why devices that send data in different formats (such as `temp: 24` and `temperature = 24°C`) need translation into a common format so different systems can work together.
-
-## Applications, Advantages, and Future
-Digital twins are already used across aerospace and structural engineering (tracking aircraft parts or steel structures), logistics and transportation (monitoring supply flows and workflows), smart cities (simulating traffic and urban plans), and healthcare (growing clinical use alongside ongoing development). Their main advantages include testing before action, remote monitoring, higher quality, and better planning and predictive maintenance.
 
 
 ## References
@@ -36,5 +26,17 @@ Digital twins are already used across aerospace and structural engineering (trac
 
 - **Digital Twin Technology Challenges and Applications: A Comprehensive Review** — Botín-Sanabria, D. M., Mihaita, A.-S., Peimbert-García, R. E., Ramírez-Moreno, M. A., Ramírez-Mendoza, R. A., & Lozoya-Santos, J. de J. (2022), *Remote Sensing*, 14(6), 1335.  
   <https://doi.org/10.3390/rs14061335>
+
+- **Apollo 13: The Successful Failure** — Mohon, L. (2020), NASA.  
+  <https://www.nasa.gov/missions/apollo/apollo-13-the-successful-failure/>
+
+- **Digital Twins: State of the art theory and practice, challenges, and open research questions** — Sharma, A., et al. (2022), *Journal of Industrial Information Integration*, 30, 100383.  
+  <https://doi.org/10.1016/j.jii.2022.100383>
+
+- **What Is a Digital Twin?** — Armstrong, L., et al. (2020), IBM Think.  
+  <https://www.ibm.com/think/topics/digital-twin#History+of+digital+twin+technology>
+
+- **Rubber Arm Experiment | MAGIC FOR HUMANS** — Willman, J.  
+  <https://www.youtube.com/watch?v=xdxlT68ygt8>
 ---
 [← Back to Home](./)
