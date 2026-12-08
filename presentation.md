@@ -1,5 +1,7 @@
 # Digital Twins
 
+**Presentation Slides (PDF):** [View / Download Slides (PDF)](digital-twins.pdf)
+
 ## References
 - Al-Ali, A. R., Gupta, R., Batool, T., Landolsi, T., Aloul, F., & Sagahyroon, A. (2020). Digital Twin Conceptual Model within the Context of Internet of Things. *Future Internet*, 12(10), 163. <https://doi.org/10.3390/fi12100163>
 - Jedermann, R., et al. (2023). Digital twin concepts for linking live sensor data with real-time models. *Journal of Sensors and Sensor Systems*, 12, 111–125.
