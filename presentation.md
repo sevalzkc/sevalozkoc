@@ -10,6 +10,19 @@ If you are interested in learning more about Digital Twins, you can explore the 
 <div style="margin-top: 32px;"></div>
 
 ## References
+
+- **Apollo 13: The Successful Failure** — Mohon, L. (2020), NASA.  
+  <https://www.nasa.gov/missions/apollo/apollo-13-the-successful-failure/>
+
+- **Digital Twins: State of the art theory and practice, challenges, and open research questions** — Sharma, A., et al. (2022), *Journal of Industrial Information Integration*, 30, 100383.  
+  <https://doi.org/10.1016/j.jii.2022.100383>
+
+- **What Is a Digital Twin?** — Armstrong, L., et al. (2020), IBM Think.  
+  <https://www.ibm.com/think/topics/digital-twin#History+of+digital+twin+technology>
+
+- **Rubber Arm Experiment | MAGIC FOR HUMANS** — Willman, J.  
+  <https://www.youtube.com/watch?v=xdxlT68ygt8>
+  
 - **Digital Twin Conceptual Model within the Context of Internet of Things** — Al-Ali, A. R., Gupta, R., Batool, T., Landolsi, T., Aloul, F., & Sagahyroon, A. (2020), *Future Internet*, 12(10), 163.  
   <https://doi.org/10.3390/fi12100163>
 
@@ -27,17 +40,5 @@ If you are interested in learning more about Digital Twins, you can explore the 
 
 - **Digital Twin Technology Challenges and Applications: A Comprehensive Review** — Botín-Sanabria, D. M., Mihaita, A.-S., Peimbert-García, R. E., Ramírez-Moreno, M. A., Ramírez-Mendoza, R. A., & Lozoya-Santos, J. de J. (2022), *Remote Sensing*, 14(6), 1335.  
   <https://doi.org/10.3390/rs14061335>
-
-- **Apollo 13: The Successful Failure** — Mohon, L. (2020), NASA.  
-  <https://www.nasa.gov/missions/apollo/apollo-13-the-successful-failure/>
-
-- **Digital Twins: State of the art theory and practice, challenges, and open research questions** — Sharma, A., et al. (2022), *Journal of Industrial Information Integration*, 30, 100383.  
-  <https://doi.org/10.1016/j.jii.2022.100383>
-
-- **What Is a Digital Twin?** — Armstrong, L., et al. (2020), IBM Think.  
-  <https://www.ibm.com/think/topics/digital-twin#History+of+digital+twin+technology>
-
-- **Rubber Arm Experiment | MAGIC FOR HUMANS** — Willman, J.  
-  <https://www.youtube.com/watch?v=xdxlT68ygt8>
 ---
 [← Back to Home](./)
