@@ -7,6 +7,7 @@ If you are interested in learning more about Digital Twins, you can explore the 
 
 <iframe src="digital-twins.pdf" width="100%" height="600px" style="border: 1px solid #ccc;"></iframe>
 
+<div style="margin-top: 32px;"></div>
 
 ## References
 - **Digital Twin Conceptual Model within the Context of Internet of Things** — Al-Ali, A. R., Gupta, R., Batool, T., Landolsi, T., Aloul, F., & Sagahyroon, A. (2020), *Future Internet*, 12(10), 163.  
